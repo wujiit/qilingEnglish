@@ -1,0 +1,23 @@
+[
+  {
+    "id": "speech-1",
+    "title": "Stay Hungry, Stay Foolish",
+    "titleTranslate": "求知若饥，虚心若愚",
+    "text": "Your time is limited, so don't waste it living someone else's life.\nDon't be trapped by dogma, which is living with the results of other people's thinking.\nDon't let the noise of others' opinions drown out your own inner voice.\nAnd most important, have the courage to follow your heart and intuition.\nThey somehow already know what you truly want to become.\nStay Hungry. Stay Foolish.",
+    "textTranslate": "你的时间是有限的，所以不要浪费时间去过别人的生活。\n不要被教条所束缚，那等于活在别人的思想成果里。\n不要让外界嘈杂的声音，淹没了你内心的直觉与声音。\n最重要的是，拥有追随你内心和直觉的勇气。\n它们不知怎的早已明白，你真正想要成为怎样的人。\n求知若饥，虚心若愚。"
+  },
+  {
+    "id": "speech-2",
+    "title": "I Have a Dream (Excerpts)",
+    "titleTranslate": "我有一个梦想（选段）",
+    "text": "I say to you today, my friends, that even though we face the difficulties of today and tomorrow, I still have a dream.\nIt is a dream deeply rooted in the American dream.\nI have a dream that one day this nation will rise up and live out the true meaning of its creed:\n'We hold these truths to be self-evident, that all men are created equal.'\nI have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character.",
+    "textTranslate": "朋友们，今天我想对大家说，尽管我们今天和明天都会面对种种艰难，但我仍然怀有一个梦想。\n这是一个深深扎根于美好追求中的梦想。\n我梦想有一天，这个国家会站立起来，真正实现其信条的真谛：\n“我们坚信这些真理是不言而喻的：人人生而平等。”\n我梦想有一天，我的四个孩子将生活在一个不以肤色、而是以品格优劣来评判他们的国度里。"
+  },
+  {
+    "id": "speech-3",
+    "title": "Gettysburg Address",
+    "titleTranslate": "葛底斯堡演说",
+    "text": "Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.\nNow we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure.\nIt is rather for us to be here dedicated to the great task remaining before us.\nThat government of the people, by the people, for the people, shall not perish from the earth.",
+    "textTranslate": "八十七年前，我们的先辈在这块大陆上建立了一个崭新的国家，它孕育于自由，并致力于人人生而平等的信念。\n当下我们正经历一场严峻的内战，考验着那个国家，或任何具有同样信念的国家，能否长久屹立。\n我们更应该在这里将自己奉献于留在我们面前的伟大事业。\n我们要使这个民有、民治、民享的政府，在地球上永世长存。"
+  }
+]

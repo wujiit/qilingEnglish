@@ -1,0 +1,16 @@
+[
+  {
+    "id": "daily-1",
+    "title": "At the Airport",
+    "titleTranslate": "在机场乘机",
+    "text": "Excuse me, where can I check in for flight CA981 to New York?\nThe check-in counters are right over there at row C.\nMay I have your passport and booking reference, please?\nHere you go. Can I get an aisle seat, if possible?\nSure, let me check the seating map for you.\nYou have one checked bag and one carry-on luggage.\nPlease head to Gate 24, boarding starts at two o'clock. Have a pleasant flight!",
+    "textTranslate": "打扰一下，请问前往纽约的 CA981 航班在哪里办理值机？\n值机柜台就在那边的 C 区。\n请出示您的护照和预订编号好吗？\n给您。如果可以的话，我能选一个靠过道的座位吗？\n没问题，我来帮您查看一下座位表。\n您有一件托运行李和一件随身行李。\n请前往 24 号登机口，下午两点开始登机。祝您旅途愉快！"
+  },
+  {
+    "id": "daily-2",
+    "title": "Dining at a Western Restaurant",
+    "titleTranslate": "西餐厅点餐",
+    "text": "Good evening! Do you have a reservation under the name Wilson?\nYes, a table for two by the window, right this way please.\nCould we see the menu and the wine list?\nCertainly, here are the menus. Today's chef special is grilled ribeye steak.\nI would like the ribeye, medium-rare, with roasted vegetables.\nAnd what would you like for your appetizer?\nI'll have the mushroom soup, thank you.",
+    "textTranslate": "晚上好！请问有以威尔逊为名的预订吗？\n有的，两位靠窗的桌位，请这边走。\n我们可以看一下菜单和酒单吗？\n当然可以，这是菜单。今天主厨推荐的是香煎肋眼牛排。\n我要一份肋眼牛排，五分熟，配烤时蔬。\n那么您的前菜想要点什么呢？\n我要一份蘑菇浓汤，谢谢。"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "title": "Practice makes perfect",
+    "titleTranslate": "熟能生巧",
+    "text": "Practice makes perfect.",
+    "textTranslate": "熟能生巧；实践出真知。"
+  },
+  {
+    "id": 2,
+    "title": "Actions speak louder",
+    "titleTranslate": "事实胜于雄辩",
+    "text": "Actions speak louder than words.",
+    "textTranslate": "事实胜于雄辩；行动胜于言语。"
+  },
+  {
+    "id": 3,
+    "title": "Time and tide",
+    "titleTranslate": "岁月不待人",
+    "text": "Time and tide wait for no man.",
+    "textTranslate": "岁月不待人；时不我待。"
+  },
+  {
+    "id": 4,
+    "title": "Where there is a will",
+    "titleTranslate": "有志者事竟成",
+    "text": "Where there is a will, there is a way.",
+    "textTranslate": "有志者事竟成。"
+  },
+  {
+    "id": 5,
+    "title": "Teamwork is required",
+    "titleTranslate": "齐心协力",
+    "text": "Teamwork is required to achieve these aims.",
+    "textTranslate": "要达到这些目标需要齐心协力。"
+  },
+  {
+    "id": 6,
+    "title": "Accurate records",
+    "titleTranslate": "准确记录",
+    "text": "Accurate records must be kept at all times.",
+    "textTranslate": "任何时候都必须保存准确的记录。"
+  },
+  {
+    "id": 7,
+    "title": "His noble example",
+    "titleTranslate": "崇高榜样",
+    "text": "His noble example will inspire us to try harder.",
+    "textTranslate": "他的崇高榜样将激励我们更加努力。"
+  },
+  {
+    "id": 8,
+    "title": "Effective measures",
+    "titleTranslate": "有效措施",
+    "text": "The government took effective measures to protect nature.",
+    "textTranslate": "政府采取了有效措施来保护自然。"
+  },
+  {
+    "id": 9,
+    "title": "Judge a book",
+    "titleTranslate": "以貌取人",
+    "text": "We should never judge a book by its cover.",
+    "textTranslate": "我们决不能以貌取人。"
+  },
+  {
+    "id": 10,
+    "title": "Knowledge and practice",
+    "titleTranslate": "学思践悟",
+    "text": "Knowledge comes from diligent study and practice.",
+    "textTranslate": "知识来源于勤奋的学习与实践。"
+  },
+  {
+    "id": 11,
+    "title": "Honesty is the policy",
+    "titleTranslate": "诚实守信",
+    "text": "Honesty is always the best policy in life.",
+    "textTranslate": "诚实始终是立身处世的上策。"
+  },
+  {
+    "id": 12,
+    "title": "Way we communicate",
+    "titleTranslate": "沟通方式",
+    "text": "Technology has changed the way we communicate.",
+    "textTranslate": "科技彻底改变了我们沟通交流的方式。"
+  },
+  {
+    "id": 13,
+    "title": "Thousand miles journey",
+    "titleTranslate": "千里之行",
+    "text": "A journey of a thousand miles begins with a single step.",
+    "textTranslate": "千里之行，始于足下。"
+  },
+  {
+    "id": 14,
+    "title": "Better late than never",
+    "titleTranslate": "迟做总比不做强",
+    "text": "Better late than never.",
+    "textTranslate": "迟做总比不做好。"
+  },
+  {
+    "id": 15,
+    "title": "Rome was not built",
+    "titleTranslate": "伟业非一日之功",
+    "text": "Rome was not built in a day.",
+    "textTranslate": "罗马不是一日建成的；伟业非一日之功。"
+  },
+  {
+    "id": 16,
+    "title": "Failure and success",
+    "titleTranslate": "成功之母",
+    "text": "Failure is the mother of success.",
+    "textTranslate": "失败乃成功之母。"
+  },
+  {
+    "id": 17,
+    "title": "Health and wealth",
+    "titleTranslate": "健康胜于财富",
+    "text": "Health is better than wealth.",
+    "textTranslate": "健康胜于财富。"
+  },
+  {
+    "id": 18,
+    "title": "Great minds",
+    "titleTranslate": "英雄所见略同",
+    "text": "Great minds think alike.",
+    "textTranslate": "英雄所见略同。"
+  },
+  {
+    "id": 19,
+    "title": "Look before leap",
+    "titleTranslate": "三思后行",
+    "text": "Look before you leap.",
+    "textTranslate": "三思而后行。"
+  },
+  {
+    "id": 20,
+    "title": "Silver lining",
+    "titleTranslate": "守得云开",
+    "text": "Every cloud has a silver lining.",
+    "textTranslate": "守得云开见月明；困境中总有一线生机。"
+  },
+  {
+    "id": 21,
+    "title": "When in Rome",
+    "titleTranslate": "入乡随俗",
+    "text": "When in Rome, do as the Romans do.",
+    "textTranslate": "入乡随俗。"
+  },
+  {
+    "id": 22,
+    "title": "Apple a day",
+    "titleTranslate": "健康饮食",
+    "text": "An apple a day keeps the doctor away.",
+    "textTranslate": "一日一苹果，医生远离我。"
+  },
+  {
+    "id": 23,
+    "title": "Friend in need",
+    "titleTranslate": "患难真情",
+    "text": "A friend in need is a friend indeed.",
+    "textTranslate": "患难见真情。"
+  },
+  {
+    "id": 24,
+    "title": "Birds of a feather",
+    "titleTranslate": "物以类聚",
+    "text": "Birds of a feather flock together.",
+    "textTranslate": "物以类聚，人以群分。"
+  },
+  {
+    "id": 25,
+    "title": "No pain no gain",
+    "titleTranslate": "一分耕耘一分收获",
+    "text": "No pain, no gain.",
+    "textTranslate": "一分耕耘，一分收获。"
+  }
+]

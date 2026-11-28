@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "enName": "cet4",
+    "name": "大学英语四级 (CET-4) 核心词汇",
+    "description": "大学英语四级词库",
+    "categoryId": 1,
+    "url": "CET4_T.json",
+    "length": 2607,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-05-10 03:10:19.294875",
+    "updatedAt": "2026-06-03 15:27:15.113708",
+    "cover": null,
+    "hidden": false,
+    "category": "中国英语考试",
+    "tags": [
+      "四级"
+    ]
+  },
+  {
+    "id": 7,
+    "enName": "kaoyan",
+    "name": "全国硕士研究生统一考研大纲词汇",
+    "description": "研究生英语入学考试词库",
+    "categoryId": 1,
+    "url": "KaoYan_3_T.json",
+    "length": 3727,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-05-10 03:10:28.558967",
+    "updatedAt": "2026-06-03 15:27:15.113708",
+    "cover": null,
+    "hidden": false,
+    "category": "中国英语考试",
+    "tags": [
+      "考研"
+    ]
+  },
+  {
+    "id": 132,
+    "enName": "gaokao3500",
+    "name": "全国普通高中英语课程标准 3500 词",
+    "description": "高考常见词 3500",
+    "categoryId": 3,
+    "url": "GaoKao_3500.json",
+    "length": 3875,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-05-10 03:12:26.981761",
+    "updatedAt": "2026-06-03 15:27:15.113708",
+    "cover": null,
+    "hidden": false,
+    "category": "中国英语考试",
+    "tags": [
+      "高考"
+    ]
+  },
+  {
+    "id": 2,
+    "enName": "cet6",
+    "name": "大学英语六级 (CET-6) 核心词汇",
+    "description": "大学英语六级词库",
+    "categoryId": 1,
+    "url": "CET6_T.json",
+    "length": 2345,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-05-10 03:10:20.664422",
+    "updatedAt": "2026-06-03 15:27:15.113708",
+    "cover": null,
+    "hidden": false,
+    "category": "中国英语考试",
+    "tags": [
+      "六级"
+    ],
+    "source": "教育部教育考试院 (NEEA) · 全国统一大纲词汇 (配以 ECDICT 词典双解与音标)",
+    "license": "Public Domain / 官方公开考试大纲",
+    "licenseUrl": "https://www.neea.edu.cn/",
+    "licenseNote": "词目基于中华人民共和国教育部考试中心发布的最新考纲词表；中文双解、词性与国际音标基于开源 ECDICT 词典编校。"
+  }
+]

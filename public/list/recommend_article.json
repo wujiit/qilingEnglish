@@ -1,0 +1,71 @@
+[
+  {
+    "id": 250,
+    "enName": "aesop",
+    "name": "伊索寓言双语精选",
+    "description": "精选古希腊经典伊索寓言故事，语言通俗简练、寓意深刻，是练习分级双语阅读与语感的绝佳读物。",
+    "categoryId": 4,
+    "url": "aesop.json",
+    "length": 5,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": true,
+    "recommended": true,
+    "cover": "",
+    "hidden": false,
+    "category": "双语经典读物",
+    "tags": [
+      "名著经典",
+      "寓言故事",
+      "公有领域"
+    ]
+  },
+  {
+    "id": 251,
+    "enName": "speeches",
+    "name": "经典名人演说与哲理短文",
+    "description": "收录乔布斯斯坦福演讲、马丁·路德·金、林肯葛底斯堡演说等传世名人经典演讲与思想名篇，感受震撼人心的语言魅力。",
+    "categoryId": 4,
+    "url": "speeches.json",
+    "length": 3,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": "",
+    "hidden": false,
+    "category": "双语经典读物",
+    "tags": [
+      "名家演说",
+      "进阶提升",
+      "思想精粹"
+    ]
+  },
+  {
+    "id": 252,
+    "enName": "daily_life",
+    "name": "实用日常情景短文",
+    "description": "涵盖机场登机、餐厅点餐、旅行出行等真实高频实用生活场景，学完即用，轻松开口。",
+    "categoryId": 4,
+    "url": "daily_life.json",
+    "length": 2,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": "",
+    "hidden": false,
+    "category": "双语经典读物",
+    "tags": [
+      "地道口语",
+      "日常生活",
+      "高频实用"
+    ]
+  }
+]

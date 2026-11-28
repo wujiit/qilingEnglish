@@ -1,0 +1,882 @@
+[
+  {
+    "id": 1,
+    "word": "k",
+    "notation": "ㅏ (아)",
+    "phonetic0": "[a]",
+    "phonetic1": "[a]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅏ] 拼读 [아]：发音类似于汉语拼音 a，张大嘴唇"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 2,
+    "word": "i",
+    "notation": "ㅑ (야)",
+    "phonetic0": "[ya]",
+    "phonetic1": "[ya]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅑ] 拼读 [야]：双元音 ya，先发 i 音再滑向 a"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 3,
+    "word": "j",
+    "notation": "ㅓ (어)",
+    "phonetic0": "[eo]",
+    "phonetic1": "[eo]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅓ] 拼读 [어]：嘴唇自然张开，舌头后缩，类似拼音 e"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 4,
+    "word": "u",
+    "notation": "ㅕ (여)",
+    "phonetic0": "[yeo]",
+    "phonetic1": "[yeo]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅕ] 拼读 [여]：双元音 yeo，先发 i 音再滑向 eo"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 5,
+    "word": "h",
+    "notation": "ㅗ (오)",
+    "phonetic0": "[o]",
+    "phonetic1": "[o]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅗ] 拼读 [오]：圆唇元音 o，嘴唇拢圆突出"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 6,
+    "word": "y",
+    "notation": "ㅛ (요)",
+    "phonetic0": "[yo]",
+    "phonetic1": "[yo]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅛ] 拼读 [요]：双元音 yo，先发 i 音再滑向 o"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 7,
+    "word": "n",
+    "notation": "ㅜ (우)",
+    "phonetic0": "[u]",
+    "phonetic1": "[u]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅜ] 拼读 [우]：圆唇元音 u，双唇收小向前突出"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 8,
+    "word": "b",
+    "notation": "ㅠ (유)",
+    "phonetic0": "[yu]",
+    "phonetic1": "[yu]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅠ] 拼读 [유]：双元音 yu，先发 i 音再滑向 u"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 9,
+    "word": "m",
+    "notation": "ㅡ (으)",
+    "phonetic0": "[eu]",
+    "phonetic1": "[eu]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅡ] 拼读 [으]：扁唇元音 eu，嘴角向两边拉开自然发声"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 10,
+    "word": "l",
+    "notation": "ㅣ (이)",
+    "phonetic0": "[i]",
+    "phonetic1": "[i]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "基本元音",
+        "cn": "字母 [ㅣ] 拼读 [이]：扁唇元音 i，同拼音 i"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 11,
+    "word": "o",
+    "notation": "ㅐ (애)",
+    "phonetic0": "[ae]",
+    "phonetic1": "[ae]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅐ] 拼读 [애]：单元音 ae，开口稍大，介于 a 和 e 之间"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 12,
+    "word": "o",
+    "notation": "ㅒ (얘)",
+    "phonetic0": "[yae]",
+    "phonetic1": "[yae]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅒ] 拼读 [얘]：双元音 yae，先发 i 再发 ae (Shift+O)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 13,
+    "word": "p",
+    "notation": "ㅔ (에)",
+    "phonetic0": "[e]",
+    "phonetic1": "[e]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅔ] 拼读 [에]：单元音 e，嘴角微开，类似英语 bet 中的 e"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 14,
+    "word": "p",
+    "notation": "ㅖ (예)",
+    "phonetic0": "[ye]",
+    "phonetic1": "[ye]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅖ] 拼读 [예]：双元音 ye，先发 i 再发 e (Shift+P)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 15,
+    "word": "hk",
+    "notation": "ㅘ (와)",
+    "phonetic0": "[wa]",
+    "phonetic1": "[wa]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅘ] 拼读 [와]：双元音 wa (ㅗ+ㅏ，键位 H+K)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 16,
+    "word": "ho",
+    "notation": "ㅙ (왜)",
+    "phonetic0": "[wae]",
+    "phonetic1": "[wae]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅙ] 拼读 [왜]：双元音 wae (ㅗ+ㅐ，键位 H+O)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 17,
+    "word": "hl",
+    "notation": "ㅚ (외)",
+    "phonetic0": "[oe]",
+    "phonetic1": "[oe]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅚ] 拼读 [외]：复合元音 oe (ㅗ+ㅣ，键位 H+L)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 18,
+    "word": "nj",
+    "notation": "ㅝ (워)",
+    "phonetic0": "[wo]",
+    "phonetic1": "[wo]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅝ] 拼读 [워]：双元音 wo (ㅜ+ㅓ，键位 N+J)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 19,
+    "word": "np",
+    "notation": "ㅞ (웨)",
+    "phonetic0": "[we]",
+    "phonetic1": "[we]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅞ] 拼读 [웨]：双元音 we (ㅜ+ㅔ，键位 N+P)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 20,
+    "word": "nl",
+    "notation": "ㅟ (위)",
+    "phonetic0": "[wi]",
+    "phonetic1": "[wi]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅟ] 拼读 [위]：复合元音 wi (ㅜ+ㅣ，键位 N+L)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 21,
+    "word": "ml",
+    "notation": "ㅢ (의)",
+    "phonetic0": "[ui]",
+    "phonetic1": "[ui]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "复合元音",
+        "cn": "字母 [ㅢ] 拼读 [의]：双元音 ui (ㅡ+ㅣ，键位 M+L)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 22,
+    "word": "rk",
+    "notation": "ㄱ (가)",
+    "phonetic0": "[g/k]",
+    "phonetic1": "[g/k]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "松辅音",
+        "cn": "字母 [ㄱ] 拼读 [가]：舌根音 g/k，字首偏弱k，字中偏浊g，键位 R"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 23,
+    "word": "sk",
+    "notation": "ㄴ (나)",
+    "phonetic0": "[n]",
+    "phonetic1": "[n]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "鼻辅音",
+        "cn": "字母 [ㄴ] 拼读 [나]：舌尖音 n，同汉语拼音 n，键位 S"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 24,
+    "word": "ek",
+    "notation": "ㄷ (다)",
+    "phonetic0": "[d/t]",
+    "phonetic1": "[d/t]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "松辅音",
+        "cn": "字母 [ㄷ] 拼读 [다]：舌尖音 d/t，字首偏t，字中偏d，键位 E"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 25,
+    "word": "fk",
+    "notation": "ㄹ (라)",
+    "phonetic0": "[r/l]",
+    "phonetic1": "[r/l]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "闪辅音",
+        "cn": "字母 [ㄹ] 拼读 [라]：闪音 r/l，字首如轻微弹舌，收音时为 l，键位 F"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 26,
+    "word": "ak",
+    "notation": "ㅁ (마)",
+    "phonetic0": "[m]",
+    "phonetic1": "[m]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "鼻辅音",
+        "cn": "字母 [ㅁ] 拼读 [마]：双唇鼻音 m，同汉语拼音 m，键位 A"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 27,
+    "word": "qk",
+    "notation": "ㅂ (바)",
+    "phonetic0": "[b/p]",
+    "phonetic1": "[b/p]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "松辅音",
+        "cn": "字母 [ㅂ] 拼读 [바]：双唇松音 b/p，字首偏p，字中偏b，键位 Q"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 28,
+    "word": "tk",
+    "notation": "ㅅ (사)",
+    "phonetic0": "[s]",
+    "phonetic1": "[s]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "松辅音",
+        "cn": "字母 [ㅅ] 拼读 [사]：舌尖擦音 s，同汉语拼音 s，遇到 i/y 时发 sh，键位 T"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 29,
+    "word": "dk",
+    "notation": "ㅇ (아)",
+    "phonetic0": "[ng / 无声]",
+    "phonetic1": "[ng / 无声]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "零辅音/收音",
+        "cn": "字母 [ㅇ] 拼读 [아]：字首不发音仅作占位；字底收音时发 ng 鼻音，键位 D"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 30,
+    "word": "wk",
+    "notation": "ㅈ (자)",
+    "phonetic0": "[j/ch]",
+    "phonetic1": "[j/ch]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "松辅音",
+        "cn": "字母 [ㅈ] 拼读 [자]：舌叶塞擦音 j，类似汉语拼音 z/j，键位 W"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 31,
+    "word": "ck",
+    "notation": "ㅊ (차)",
+    "phonetic0": "[ch]",
+    "phonetic1": "[ch]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "送气辅音",
+        "cn": "字母 [ㅊ] 拼读 [차]：送气塞擦音 ch，类似汉语拼音 c/q，键位 C"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 32,
+    "word": "zk",
+    "notation": "ㅋ (카)",
+    "phonetic0": "[k]",
+    "phonetic1": "[k]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "送气辅音",
+        "cn": "字母 [ㅋ] 拼读 [카]：送气塞音 k，同汉语拼音 k，爆发力强，键位 Z"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 33,
+    "word": "xk",
+    "notation": "ㅌ (타)",
+    "phonetic0": "[t]",
+    "phonetic1": "[t]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "送气辅音",
+        "cn": "字母 [ㅌ] 拼读 [타]：送气塞音 t，同汉语拼音 t，爆发力强，键位 X"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 34,
+    "word": "vk",
+    "notation": "ㅍ (파)",
+    "phonetic0": "[p]",
+    "phonetic1": "[p]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "送气辅音",
+        "cn": "字母 [ㅍ] 拼读 [파]：送气双唇音 p，同汉语拼音 p，爆发力强，键位 V"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 35,
+    "word": "gk",
+    "notation": "ㅎ (하)",
+    "phonetic0": "[h]",
+    "phonetic1": "[h]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "喉辅音",
+        "cn": "字母 [ㅎ] 拼读 [하]：喉壁擦音 h，同汉语拼音 h，键位 G"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 36,
+    "word": "rk",
+    "notation": "ㄲ (까)",
+    "phonetic0": "[kk]",
+    "phonetic1": "[kk]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "紧辅音",
+        "cn": "字母 [ㄲ] 拼读 [까]：紧音 kk，不送气紧喉音 (Shift+R)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 37,
+    "word": "ek",
+    "notation": "ㄸ (따)",
+    "phonetic0": "[tt]",
+    "phonetic1": "[tt]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "紧辅音",
+        "cn": "字母 [ㄸ] 拼读 [따]：紧音 tt，不送气紧喉音 (Shift+E)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 38,
+    "word": "qk",
+    "notation": "ㅃ (빠)",
+    "phonetic0": "[pp]",
+    "phonetic1": "[pp]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "紧辅音",
+        "cn": "字母 [ㅃ] 拼读 [빠]：紧音 pp，不送气紧喉音 (Shift+Q)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 39,
+    "word": "tk",
+    "notation": "ㅆ (싸)",
+    "phonetic0": "[ss]",
+    "phonetic1": "[ss]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "紧辅音",
+        "cn": "字母 [ㅆ] 拼读 [싸]：紧音 ss，不送气紧喉音 (Shift+T)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 40,
+    "word": "wk",
+    "notation": "ㅉ (짜)",
+    "phonetic0": "[jj]",
+    "phonetic1": "[jj]",
+    "synos": [],
+    "etymology": null,
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": null,
+    "langType": "ko",
+    "trans": [
+      {
+        "pos": "紧辅音",
+        "cn": "字母 [ㅉ] 拼读 [짜]：紧音 jj，不送气紧喉音 (Shift+W)"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  }
+]
